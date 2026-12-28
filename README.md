@@ -1,6 +1,25 @@
+---
+license: other
+license_name: mixed-public-domain-and-reviewed
+task_categories:
+- text-generation
+language:
+- zh
+pretty_name: 净语 PureText
+size_categories:
+- 1K<n<10K
+tags:
+- chinese
+- pretraining-corpus
+configs:
+- config_name: default
+  data_files:
+  - split: train
+    path: datasets/*/*.parquet
+---
 # 净语 PureText · 高质量文本语料
 
-> 人工逐条审查、提纯沉淀的高质量文本数据集。最近更新：2026-12-28T11:51:01.641Z
+> 人工逐条审查、提纯沉淀的高质量文本数据集。最近更新：2026-12-28T15:17:55.636Z
 
 - 样本总数：**2258**
 - 组织方式：按领域划分为多个子数据集，存放在 `datasets/<领域>/`，每个子数据集有独立的 `README.md`、`manifest.json` 与 `<领域>.parquet`
@@ -11,18 +30,18 @@
 
 | 领域（子数据集） | 目录 | 样本数 | 来源数据集 |
 | --- | --- | ---: | --- |
-| [新闻](datasets/news/README.md) | `datasets/news/` | 1 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
-| [生物](datasets/biology/README.md) | `datasets/biology/` | 1 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
-| [文学](datasets/literature/README.md) | `datasets/literature/` | 1868 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
 | [人工智能](datasets/ai/README.md) | `datasets/ai/` | 24 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
-| [教育](datasets/education/README.md) | `datasets/education/` | 43 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
-| [法律](datasets/law/README.md) | `datasets/law/` | 143 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
-| [医学](datasets/medicine/README.md) | `datasets/medicine/` | 40 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [生物](datasets/biology/README.md) | `datasets/biology/` | 1 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
 | [代码](datasets/code/README.md) | `datasets/code/` | 8 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
-| [其他](datasets/other/README.md) | `datasets/other/` | 90 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
-| [财经](datasets/finance/README.md) | `datasets/finance/` | 6 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [教育](datasets/education/README.md) | `datasets/education/` | 43 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
 | [百科](datasets/encyclopedia/README.md) | `datasets/encyclopedia/` | 29 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [财经](datasets/finance/README.md) | `datasets/finance/` | 6 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
 | [通用](datasets/general/README.md) | `datasets/general/` | 5 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [法律](datasets/law/README.md) | `datasets/law/` | 143 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [文学](datasets/literature/README.md) | `datasets/literature/` | 1868 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [医学](datasets/medicine/README.md) | `datasets/medicine/` | 40 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [新闻](datasets/news/README.md) | `datasets/news/` | 1 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
+| [其他](datasets/other/README.md) | `datasets/other/` | 90 | [manual/pasted](https://modelscope.cn/datasets/manual/pasted) |
 
 ## 说明
 
