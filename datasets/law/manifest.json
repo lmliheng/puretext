@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "domain": "law",
+  "domainLabel": "法律",
+  "updatedAt": "2026-12-28T08:31:57.139Z",
+  "totalSamples": 3,
+  "parquet": "datasets/law/law.parquet",
+  "note": "净语 PureText · 法律领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
+  "sources": [
+    {
+      "dataset": "manual/pasted",
+      "revision": "manual",
+      "path": "law.jsonl",
+      "fileKind": "text",
+      "domain": "law",
+      "domainLabel": "法律",
+      "exportFile": "datasets/law/manual__pasted/law.jsonl",
+      "samples": 3,
+      "rowIndexes": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "fc9b461135df10d00bc399f5da5117c3b11406d0c69e0437667a60f84ff98f10"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-28T08:31:57.139Z",
+  "totalSamples": 8,
+  "note": "由数据集处理平台人工审查后提交；按领域划分为 datasets/<领域>/ 子数据集，每个子数据集有独立的 README.md、manifest.json 与 parquet；每行保留 ModelScope 源数据原始字段。",
+  "domains": [
+    {
+      "domain": "education",
+      "label": "教育",
+      "samples": 4,
+      "readme": "datasets/education/README.md",
+      "manifest": "datasets/education/manifest.json",
+      "parquet": "datasets/education/education.parquet"
+    },
+    {
+      "domain": "law",
+      "label": "法律",
+      "samples": 3,
+      "readme": "datasets/law/README.md",
+      "manifest": "datasets/law/manifest.json",
+      "parquet": "datasets/law/law.parquet"
+    },
+    {
+      "domain": "news",
+      "label": "新闻",
+      "samples": 1,
+      "readme": "datasets/news/README.md",
+      "manifest": "datasets/news/manifest.json",
+      "parquet": "datasets/news/news.parquet"
+    }
+  ],
+  "sources": [
+    {
+      "dataset": "manual/pasted",
+      "revision": "manual",
+      "path": "education.jsonl",
+      "fileKind": "text",
+      "domain": "education",
+      "domainLabel": "教育",
+      "exportFile": "datasets/education/manual__pasted/education.jsonl",
+      "samples": 4,
+      "rowIndexes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "339f51affc99a6ea171686f989153ee2ef0c8346a6a8a44438daf6c4f663e672"
+    },
+    {
+      "dataset": "manual/pasted",
+      "revision": "manual",
+      "path": "law.jsonl",
+      "fileKind": "text",
+      "domain": "law",
+      "domainLabel": "法律",
+      "exportFile": "datasets/law/manual__pasted/law.jsonl",
+      "samples": 3,
+      "rowIndexes": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "fc9b461135df10d00bc399f5da5117c3b11406d0c69e0437667a60f84ff98f10"
+    },
+    {
+      "dataset": "manual/pasted",
+      "revision": "manual",
+      "path": "news.jsonl",
+      "fileKind": "text",
+      "domain": "news",
+      "domainLabel": "新闻",
+      "exportFile": "datasets/news/manual__pasted/news.jsonl",
+      "samples": 1,
+      "rowIndexes": [
+        0
+      ],
+      "sha256": "786fce1f014e6baadb5411e27b7a872c9b5cb7810ce15031c6086c13d3e2db63"
+    }
+  ]
+}
