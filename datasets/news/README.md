@@ -1,6 +1,6 @@
 # 净语 PureText · 新闻领域
 
-> 人工逐条审查、提纯沉淀的高质量新闻文本子数据集。最近更新：2026-12-28T11:47:18.713Z
+> 人工逐条审查、提纯沉淀的高质量新闻文本子数据集。最近更新：2026-12-28T11:51:01.641Z
 
 - 样本总数：**1**
 - Parquet 文件：`news.parquet`（列：text、domain、source、source_path、source_row、note、added_at、hash）

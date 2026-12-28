@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "domain": "general",
   "domainLabel": "通用",
-  "updatedAt": "2026-12-28T11:47:18.713Z",
+  "updatedAt": "2026-12-28T11:51:01.641Z",
   "totalSamples": 5,
   "parquet": "datasets/general/general.parquet",
   "note": "净语 PureText · 通用领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
