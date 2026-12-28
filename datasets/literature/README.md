@@ -1,6 +1,6 @@
 # 净语 PureText · 文学领域
 
-> 人工逐条审查、提纯沉淀的高质量文学文本子数据集。最近更新：2026-12-28T11:46:38.695Z
+> 人工逐条审查、提纯沉淀的高质量文学文本子数据集。最近更新：2026-12-28T11:47:18.713Z
 
 - 样本总数：**1868**
 - Parquet 文件：`literature.parquet`（列：text、domain、source、source_path、source_row、note、added_at、hash）
