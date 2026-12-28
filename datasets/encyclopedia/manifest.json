@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "domain": "encyclopedia",
   "domainLabel": "百科",
-  "updatedAt": "2026-12-28T11:45:52.390Z",
+  "updatedAt": "2026-12-28T11:46:38.695Z",
   "totalSamples": 29,
   "parquet": "datasets/encyclopedia/encyclopedia.parquet",
   "note": "净语 PureText · 百科领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",

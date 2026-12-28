@@ -1,6 +1,6 @@
 # 净语 PureText · 百科领域
 
-> 人工逐条审查、提纯沉淀的高质量百科文本子数据集。最近更新：2026-12-28T11:45:52.390Z
+> 人工逐条审查、提纯沉淀的高质量百科文本子数据集。最近更新：2026-12-28T11:46:38.695Z
 
 - 样本总数：**29**
 - Parquet 文件：`encyclopedia.parquet`（列：text、domain、source、source_path、source_row、note、added_at、hash）
