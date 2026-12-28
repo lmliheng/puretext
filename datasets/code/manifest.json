@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "domain": "code",
+  "domainLabel": "代码",
+  "updatedAt": "2026-12-28T11:45:52.390Z",
+  "totalSamples": 8,
+  "parquet": "datasets/code/code.parquet",
+  "note": "净语 PureText · 代码领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
+  "sources": [
+    {
+      "dataset": "manual/pasted",
+      "revision": "manual",
+      "path": "code.jsonl",
+      "fileKind": "text",
+      "domain": "code",
+      "domainLabel": "代码",
+      "exportFile": "datasets/code/manual__pasted/code.jsonl",
+      "samples": 8,
+      "rowIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sha256": "759b183e436b5af8fe88b08da567a08382ecbada6b61f412150f7a919674f619"
+    }
+  ]
+}

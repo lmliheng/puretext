@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "domain": "general",
+  "domainLabel": "通用",
+  "updatedAt": "2026-12-28T11:45:52.390Z",
+  "totalSamples": 5,
+  "parquet": "datasets/general/general.parquet",
+  "note": "净语 PureText · 通用领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
+  "sources": [
+    {
+      "dataset": "manual/pasted",
+      "revision": "manual",
+      "path": "general.jsonl",
+      "fileKind": "text",
+      "domain": "general",
+      "domainLabel": "通用",
+      "exportFile": "datasets/general/manual__pasted/general.jsonl",
+      "samples": 5,
+      "rowIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "12c5a5ded85342df265f63fbace70f45c732f5d4f1d293adaa900de0ee3a3286"
+    }
+  ]
+}
