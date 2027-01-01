@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "domain": "hardware",
   "domainLabel": "硬件",
-  "updatedAt": "2027-01-01T14:42:33.311Z",
-  "totalSamples": 495,
+  "updatedAt": "2027-01-01T16:48:06.971Z",
+  "totalSamples": 658,
   "parquet": "datasets/hardware/hardware.parquet",
   "note": "净语 PureText · 硬件领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -15,7 +15,7 @@
       "domain": "hardware",
       "domainLabel": "硬件",
       "exportFile": "datasets/hardware/manual__pasted/hardware.jsonl",
-      "samples": 495,
+      "samples": 658,
       "rowIndexes": [
         0,
         1,
@@ -511,9 +511,28 @@
         512,
         513,
         514,
-        515
+        515,
+        50,
+        60,
+        150,
+        192,
+        298,
+        365,
+        366,
+        374,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579
       ],
-      "sha256": "87d52d6a43ed052a2bcc30ebcce1872d32968f82633a8b879a6b1252d30a2c93"
+      "sha256": "0a14ac1db7b562ab8b8e2a739ef8742617df14180be19defadd3855be2a9b51d"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "domain": "encyclopedia",
   "domainLabel": "百科",
-  "updatedAt": "2027-01-01T14:42:33.311Z",
-  "totalSamples": 2762,
+  "updatedAt": "2027-01-01T16:48:06.971Z",
+  "totalSamples": 2791,
   "parquet": "datasets/encyclopedia/encyclopedia.parquet",
   "note": "净语 PureText · 百科领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -15,7 +15,7 @@
       "domain": "encyclopedia",
       "domainLabel": "百科",
       "exportFile": "datasets/encyclopedia/manual__pasted/encyclopedia.jsonl",
-      "samples": 2762,
+      "samples": 2791,
       "rowIndexes": [
         0,
         1,
@@ -2778,9 +2778,10 @@
         2820,
         2821,
         2822,
-        2823
+        2823,
+        44
       ],
-      "sha256": "7fd7f0201941bde7eed7d8de534181e2dac066ed8d736eca52c335354bd21a6a"
+      "sha256": "e8bc9f8834eb1c2de659810cb64470d319aee0e22abd4872f1a407a683404bb3"
     }
   ]
 }

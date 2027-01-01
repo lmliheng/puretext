@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "domain": "ai",
   "domainLabel": "人工智能",
-  "updatedAt": "2027-01-01T14:42:33.311Z",
-  "totalSamples": 293,
+  "updatedAt": "2027-01-01T16:48:06.971Z",
+  "totalSamples": 436,
   "parquet": "datasets/ai/ai.parquet",
   "note": "净语 PureText · 人工智能领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -15,7 +15,7 @@
       "domain": "ai",
       "domainLabel": "人工智能",
       "exportFile": "datasets/ai/manual__pasted/ai.jsonl",
-      "samples": 293,
+      "samples": 436,
       "rowIndexes": [
         0,
         1,
@@ -288,9 +288,19 @@
         270,
         271,
         272,
-        273
+        273,
+        72,
+        87,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329
       ],
-      "sha256": "3d9e1609168184adfb15c7bea6ae6ad5e03b978965f0cd2084982b89b475dfcf"
+      "sha256": "09f681ad98ed90269f84862fd00ecd3e2ca7c554396b05be3d21ad98b3e99eef"
     }
   ]
 }

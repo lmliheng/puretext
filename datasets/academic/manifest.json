@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "domain": "academic",
   "domainLabel": "学术论文",
-  "updatedAt": "2027-01-01T14:42:33.311Z",
-  "totalSamples": 2973,
+  "updatedAt": "2027-01-01T16:48:06.971Z",
+  "totalSamples": 3061,
   "parquet": "datasets/academic/academic.parquet",
   "note": "净语 PureText · 学术论文领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -15,7 +15,7 @@
       "domain": "academic",
       "domainLabel": "学术论文",
       "exportFile": "datasets/academic/manual__pasted/academic.jsonl",
-      "samples": 2973,
+      "samples": 3061,
       "rowIndexes": [
         0,
         2,
@@ -2991,7 +2991,7 @@
         2974,
         2975
       ],
-      "sha256": "2d01eed34f1b9a8da8378c7527a0ef640211c184754ae426624bcecb2a71099c"
+      "sha256": "8032ed6c2d66e3c89472b6f0296420418396e0e5b9a043e3e8612bd72878c50b"
     }
   ]
 }

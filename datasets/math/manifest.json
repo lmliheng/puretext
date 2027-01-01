@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "domain": "math",
   "domainLabel": "数学",
-  "updatedAt": "2027-01-01T14:42:33.311Z",
-  "totalSamples": 620,
+  "updatedAt": "2027-01-01T16:48:06.971Z",
+  "totalSamples": 891,
   "parquet": "datasets/math/math.parquet",
   "note": "净语 PureText · 数学领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -15,7 +15,7 @@
       "domain": "math",
       "domainLabel": "数学",
       "exportFile": "datasets/math/manual__pasted/math.jsonl",
-      "samples": 620,
+      "samples": 891,
       "rowIndexes": [
         0,
         2,
@@ -636,9 +636,27 @@
         642,
         643,
         644,
-        645
+        645,
+        43,
+        95,
+        203,
+        243,
+        365,
+        404,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
       ],
-      "sha256": "7bc26c91c3d6099de1b9200f33b304448ce399d28c89ed87518a7aa7ce90cfa0"
+      "sha256": "1615d621053e9d42dbde9fc5d8af18fbc381d1efafd11b79ebd6363f63a402c7"
     }
   ]
 }

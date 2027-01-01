@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "domain": "finance",
   "domainLabel": "财经",
-  "updatedAt": "2027-01-01T14:42:33.311Z",
-  "totalSamples": 2388,
+  "updatedAt": "2027-01-01T16:48:06.971Z",
+  "totalSamples": 2427,
   "parquet": "datasets/finance/finance.parquet",
   "note": "净语 PureText · 财经领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -15,7 +15,7 @@
       "domain": "finance",
       "domainLabel": "财经",
       "exportFile": "datasets/finance/manual__pasted/finance.jsonl",
-      "samples": 2388,
+      "samples": 2427,
       "rowIndexes": [
         0,
         1,
@@ -2400,9 +2400,14 @@
         2451,
         2452,
         2453,
-        2454
+        2454,
+        134,
+        136,
+        423,
+        473,
+        539
       ],
-      "sha256": "7463fdb650a4a80d6b38d2aaa9b679f1872a071377354ec8aaae36facb0f5699"
+      "sha256": "d18b21e1694c18155293b6b9c2a6d9cfa9c016084b0df94cd19c2edbacae9de8"
     }
   ]
 }
