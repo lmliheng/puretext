@@ -2,11 +2,12 @@
   "schemaVersion": 2,
   "domain": "code",
   "domainLabel": "代码",
-  "updatedAt": "2027-01-02T05:41:23.426Z",
-  "totalSamples": 626,
+  "updatedAt": "2027-01-02T06:46:12.656Z",
+  "totalSamples": 688,
   "parquets": [
     "datasets/code/train-00000.parquet",
-    "datasets/code/train-00001.parquet"
+    "datasets/code/train-00001.parquet",
+    "datasets/code/train-00002.parquet"
   ],
   "note": "净语 PureText · 代码领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -18,7 +19,7 @@
       "domain": "code",
       "domainLabel": "代码",
       "exportFile": "datasets/code/manual__pasted/code.jsonl",
-      "samples": 626,
+      "samples": 688,
       "rowIndexes": [
         0,
         1,
@@ -482,7 +483,7 @@
         34,
         71
       ],
-      "sha256": "7a488a1322b04503b1495fc25512129fdba33bff95e49387f37c3518125d6dd6"
+      "sha256": "12ed44670e560a9aef45a2812fcac0f6095663fb279a21b4171b78f4e7f1c561"
     }
   ]
 }

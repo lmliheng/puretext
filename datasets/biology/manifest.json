@@ -2,11 +2,12 @@
   "schemaVersion": 2,
   "domain": "biology",
   "domainLabel": "生物",
-  "updatedAt": "2027-01-02T05:41:23.426Z",
-  "totalSamples": 1737,
+  "updatedAt": "2027-01-02T06:46:12.656Z",
+  "totalSamples": 1772,
   "parquets": [
     "datasets/biology/train-00000.parquet",
-    "datasets/biology/train-00001.parquet"
+    "datasets/biology/train-00001.parquet",
+    "datasets/biology/train-00002.parquet"
   ],
   "note": "净语 PureText · 生物领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
@@ -18,7 +19,7 @@
       "domain": "biology",
       "domainLabel": "生物",
       "exportFile": "datasets/biology/manual__pasted/biology.jsonl",
-      "samples": 1737,
+      "samples": 1772,
       "rowIndexes": [
         0,
         1,
@@ -1399,9 +1400,10 @@
         622,
         735,
         882,
-        997
+        997,
+        54
       ],
-      "sha256": "709fff1d5ab473362609047c68e608d6e6f4b17780b9239be4ca0a3479ee894b"
+      "sha256": "a9019537096e4d5fc80dd30d1153e1fe3b2921b2b8d1477d4fe745938e600077"
     }
   ]
 }
