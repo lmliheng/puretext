@@ -2,9 +2,12 @@
   "schemaVersion": 2,
   "domain": "literature",
   "domainLabel": "文学",
-  "updatedAt": "2027-01-01T16:48:06.971Z",
-  "totalSamples": 459,
-  "parquet": "datasets/literature/literature.parquet",
+  "updatedAt": "2027-01-02T05:41:23.426Z",
+  "totalSamples": 471,
+  "parquets": [
+    "datasets/literature/train-00000.parquet",
+    "datasets/literature/train-00001.parquet"
+  ],
   "note": "净语 PureText · 文学领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
     {
@@ -15,7 +18,7 @@
       "domain": "literature",
       "domainLabel": "文学",
       "exportFile": "datasets/literature/manual__pasted/literature.jsonl",
-      "samples": 459,
+      "samples": 471,
       "rowIndexes": [
         317,
         318,
@@ -473,9 +476,21 @@
         464,
         465,
         466,
-        467
+        467,
+        3,
+        4,
+        12,
+        35,
+        36,
+        53,
+        56,
+        58,
+        65,
+        107,
+        259,
+        347
       ],
-      "sha256": "9be8ff93a7cc18e9a825ad881a4dd2fd7211907355602c76adf2a757f343e158"
+      "sha256": "e366bc2c8e7443f810c27fa573abcf682e4940e4d71691fb765faf3547eca416"
     }
   ]
 }

@@ -2,9 +2,12 @@
   "schemaVersion": 2,
   "domain": "news",
   "domainLabel": "新闻",
-  "updatedAt": "2027-01-01T16:48:06.971Z",
-  "totalSamples": 156,
-  "parquet": "datasets/news/news.parquet",
+  "updatedAt": "2027-01-02T05:41:23.426Z",
+  "totalSamples": 162,
+  "parquets": [
+    "datasets/news/train-00000.parquet",
+    "datasets/news/train-00001.parquet"
+  ],
   "note": "净语 PureText · 新闻领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
     {
@@ -15,7 +18,7 @@
       "domain": "news",
       "domainLabel": "新闻",
       "exportFile": "datasets/news/manual__pasted/news.jsonl",
-      "samples": 156,
+      "samples": 162,
       "rowIndexes": [
         0,
         1,
@@ -171,9 +174,15 @@
         157,
         158,
         159,
-        160
+        160,
+        2,
+        4,
+        11,
+        18,
+        19,
+        106
       ],
-      "sha256": "ca124e8425a61d0a55c6bb121ba1b9d10e75506f2e37b8ff9ea60e69eb088571"
+      "sha256": "842acbb4ba5437a06d8fe5bd286c38853927a60eae261514d2c9959c1db22030"
     }
   ]
 }

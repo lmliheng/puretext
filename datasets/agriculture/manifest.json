@@ -2,9 +2,12 @@
   "schemaVersion": 2,
   "domain": "agriculture",
   "domainLabel": "农业",
-  "updatedAt": "2027-01-01T16:48:06.971Z",
-  "totalSamples": 884,
-  "parquet": "datasets/agriculture/agriculture.parquet",
+  "updatedAt": "2027-01-02T05:41:23.426Z",
+  "totalSamples": 903,
+  "parquets": [
+    "datasets/agriculture/train-00000.parquet",
+    "datasets/agriculture/train-00001.parquet"
+  ],
   "note": "净语 PureText · 农业领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
     {
@@ -15,7 +18,7 @@
       "domain": "agriculture",
       "domainLabel": "农业",
       "exportFile": "datasets/agriculture/manual__pasted/agriculture.jsonl",
-      "samples": 884,
+      "samples": 903,
       "rowIndexes": [
         0,
         1,
@@ -891,9 +894,28 @@
         895,
         896,
         897,
-        29
+        29,
+        10,
+        15,
+        23,
+        31,
+        47,
+        50,
+        52,
+        58,
+        78,
+        103,
+        123,
+        157,
+        158,
+        273,
+        287,
+        315,
+        369,
+        379,
+        554
       ],
-      "sha256": "1644bc49bfd23bedeb29aabb417bb6c4f2e724565487703f4a6d407f5c784419"
+      "sha256": "b8018c38a5e2881e1a8e85e64912b9629330a8757a56ea8a809e7de4b9abc00d"
     }
   ]
 }

@@ -2,9 +2,12 @@
   "schemaVersion": 2,
   "domain": "academic",
   "domainLabel": "学术论文",
-  "updatedAt": "2027-01-01T16:48:06.971Z",
-  "totalSamples": 3061,
-  "parquet": "datasets/academic/academic.parquet",
+  "updatedAt": "2027-01-02T05:41:23.426Z",
+  "totalSamples": 3064,
+  "parquets": [
+    "datasets/academic/train-00000.parquet",
+    "datasets/academic/train-00001.parquet"
+  ],
   "note": "净语 PureText · 学术论文领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
     {
@@ -15,7 +18,7 @@
       "domain": "academic",
       "domainLabel": "学术论文",
       "exportFile": "datasets/academic/manual__pasted/academic.jsonl",
-      "samples": 3061,
+      "samples": 3064,
       "rowIndexes": [
         0,
         2,
@@ -2989,9 +2992,12 @@
         2972,
         2973,
         2974,
-        2975
+        2975,
+        1,
+        7,
+        8
       ],
-      "sha256": "8032ed6c2d66e3c89472b6f0296420418396e0e5b9a043e3e8612bd72878c50b"
+      "sha256": "fcae96b436988459184fd96c656354762cfe50462948b7bdec6fa8ababb5cbb6"
     }
   ]
 }

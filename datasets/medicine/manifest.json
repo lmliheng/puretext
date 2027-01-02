@@ -2,9 +2,12 @@
   "schemaVersion": 2,
   "domain": "medicine",
   "domainLabel": "医学",
-  "updatedAt": "2027-01-01T16:48:06.971Z",
-  "totalSamples": 21559,
-  "parquet": "datasets/medicine/medicine.parquet",
+  "updatedAt": "2027-01-02T05:41:23.426Z",
+  "totalSamples": 21585,
+  "parquets": [
+    "datasets/medicine/train-00000.parquet",
+    "datasets/medicine/train-00001.parquet"
+  ],
   "note": "净语 PureText · 医学领域子数据集。由数据集处理平台人工审查后提交，每行保留 ModelScope 源数据原始字段。",
   "sources": [
     {
@@ -15,7 +18,7 @@
       "domain": "medicine",
       "domainLabel": "医学",
       "exportFile": "datasets/medicine/manual__pasted/medicine.jsonl",
-      "samples": 21559,
+      "samples": 21585,
       "rowIndexes": [
         0,
         1,
@@ -5018,7 +5021,7 @@
         5034,
         5035
       ],
-      "sha256": "e7e6e70fd9a5d017b555adace652bada7640cf3d015d314f44f86a6c716cc0b5"
+      "sha256": "d73f9d2aa49ce084a5344a408ac27cb84fa6ec09dbe3d428fd88362f029a911d"
     }
   ]
 }
